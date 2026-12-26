@@ -1,0 +1,337 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Live Translation — SignBridge</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="9e148950fb2cd167===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#005C55',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#0F766E',
+        'on-primary-container': '#A3FAEF',
+        'primary-tint': '#E8F3F0',
+        'on-primary-tint': '#00201D',
+        'secondary': '#904D00',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#FE932C',
+        'on-secondary-container': '#663500',
+        'secondary-tint': '#FFEDE3',
+        'on-secondary-tint': '#2F1500',
+        'tertiary': '#7F4025',
+        'on-tertiary': '#FFFFFF',
+        'tertiary-container': '#9C573A',
+        'on-tertiary-container': '#FFE5DB',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#93000A',
+        'background': '#F8F9FF',
+        'on-background': '#0B1C30',
+        'surface': '#F8F9FF',
+        'surface-dim': '#CBDBF5',
+        'surface-bright': '#F8F9FF',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#EFF4FF',
+        'surface-container': '#E5EEFF',
+        'surface-container-high': '#DCE9FF',
+        'surface-container-highest': '#D3E4FE',
+        'on-surface': '#0B1C30',
+        'surface-variant': '#D9E5E2',
+        'on-surface-variant': '#3E4947',
+        'outline': '#6E7977',
+        'outline-variant': '#BDC9C6',
+        'inverse-surface': '#213145',
+        'inverse-on-surface': '#EAF1FF',
+        'inverse-primary': '#80D5CB',
+        'shadow': '#000000',
+        'scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '20px',
+        'page-margin': '20px',
+        'section': '24px',
+      },
+      fontFamily: {
+        'display': ['"Lato"', 'sans-serif'],
+        'headline': ['"Lato"', 'sans-serif'],
+        'title': ['"Lato"', 'sans-serif'],
+        'body': ['"Lato"', 'sans-serif'],
+        'label': ['"Lato"', 'sans-serif'],
+        'transcript': ['"Tinos"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0.15px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0.15px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'transcript-lg': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '700' }],
+        'transcript-md': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Tinos:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-surface text-on-surface antialiased">
+  <div class="min-h-screen max-w-[390px] mx-auto bg-surface flex flex-col justify-between px-page-margin py-gutter-lg gap-gutter-lg">
+
+    <!-- Top Status Bar: Listening Indicator, Mic Status, Buffer Counter -->
+    <header class="flex items-center justify-between gap-gutter-sm">
+      <div class="flex items-center gap-gutter-sm flex-wrap">
+        <!-- COMPONENT: badge-status -->
+        <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-primary-tint text-on-primary-tint border border-outline-variant">
+          <span class="w-2 h-2 rounded-full bg-primary" aria-hidden="true"></span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">Listening</span>
+        </span>
+
+        <!-- COMPONENT: badge-warning -->
+        <span data-component-id="badge-warning" data-component-type="badge" data-component-variant="warning" role="status" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-secondary-tint text-on-secondary-tint">
+          <span class="material-symbols-outlined text-[14px]" aria-hidden="true">mic</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">Mic Active</span>
+        </span>
+      </div>
+
+      <!-- Rolling 20-Sentence Buffer Indicator -->
+      <!-- COMPONENT: badge-numeric -->
+      <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" role="status" aria-label="Conversation buffer count" class="inline-flex items-center justify-center min-w-[24px] h-7 px-gutter-sm rounded-full bg-surface-container text-on-surface">
+        <span data-design-text-token="label-sm" class="font-label text-label-sm tabular-nums">4 / 20</span>
+      </span>
+    </header>
+
+    <!-- Main Content: Sign Visual Stage + Live Transcript -->
+    <main class="flex-1 flex flex-col gap-gutter-lg">
+
+      <!-- Dedicated Sign Language Visual Stage -->
+      <!-- COMPONENT: card-elevated -->
+      <section aria-label="Sign language visual translation" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="w-full rounded-lg bg-surface-container-lowest text-on-surface border border-outline-variant shadow-sm p-gutter-lg flex flex-col gap-gutter-md">
+        <header class="flex items-center justify-between gap-gutter-sm">
+          <div class="flex flex-col">
+            <h2 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Sign Language Visual</h2>
+            <p id="sign-lang-label" data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">American Sign Language (ASL)</p>
+          </div>
+          <span id="sign-word-badge" data-design-text-token="label-md" class="font-label text-label-md px-gutter-md py-gutter-xs rounded-full bg-primary-tint text-on-primary-tint">
+            HELLO
+          </span>
+        </header>
+
+        <!-- Sign Illustration Display -->
+        <div class="rounded-md bg-surface-container-low p-gutter-md flex flex-col items-center justify-center gap-gutter-sm">
+          <img id="sign-visual-img" src="https://lh3.googleusercontent.com/aida/ALJJyrDgqofIfFrFKAu6TPsiJb1nZ-6hQogMuZe7jFgaQpkIyHvDM1BrouUTEGo3_c6wbzAJx3x7LGd9SHJfkmuRSP2zUa8tT6lPOL8pMEZuCXJZOKeRZierXWLp_10fCQyPaEBytOOw_wspAtlWqI6EltEL3fXQQVtr8DtGXADW7AKCItFP_J4tgySdnFZOsBCvznlk7H6WZEwOqfFyJHnfxMeboXAYgskflv4jZubRNcr3ypqlyQ" alt="ASL sign illustration for Hello" class="w-40 h-40 object-contain rounded-md" data-stitch-original-src="9028db7d21ffec51===../../images/sign_hello.jpg">
+          <p id="sign-cue-text" data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-center">
+            Open hand at forehead, moving outward
+          </p>
+        </div>
+
+        <!-- Synchronized Word-by-Word Sign Selector -->
+        <div class="flex items-center gap-gutter-xs flex-wrap" role="group" aria-label="Sentence sign sequence">
+          <button type="button" data-sign="hello" class="sign-chip px-gutter-md py-gutter-xs rounded-full bg-primary text-on-primary font-label text-label-sm cursor-pointer">
+            Hello
+          </button>
+          <button type="button" data-sign="where" class="sign-chip px-gutter-md py-gutter-xs rounded-full bg-surface-container text-on-surface font-label text-label-sm hover:bg-surface-container-high cursor-pointer">
+            Where
+          </button>
+          <button type="button" data-sign="help" class="sign-chip px-gutter-md py-gutter-xs rounded-full bg-surface-container text-on-surface font-label text-label-sm hover:bg-surface-container-high cursor-pointer">
+            Help
+          </button>
+        </div>
+      </section>
+
+      <!-- Real-Time Recognized Speech Transcript -->
+      <section aria-label="Live speech transcript" class="flex-1 flex flex-col gap-gutter-sm">
+        <div class="flex items-center justify-between gap-gutter-sm px-gutter-xs">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant">Live Captions (Times Serif)</span>
+          <div class="flex items-center gap-gutter-xs">
+            <button id="font-dec-btn" type="button" aria-label="Decrease text size" class="px-gutter-sm py-gutter-xs rounded-sm bg-surface-container-lowest border border-outline-variant text-on-surface font-label text-label-sm hover:bg-surface-container-low cursor-pointer">
+              A-
+            </button>
+            <button id="font-inc-btn" type="button" aria-label="Increase text size" class="px-gutter-sm py-gutter-xs rounded-sm bg-surface-container-lowest border border-outline-variant text-on-surface font-label text-label-sm hover:bg-surface-container-low cursor-pointer">
+              A+
+            </button>
+          </div>
+        </div>
+
+        <!-- Previous Sentences (Dimmed, Oldest at Top, Max 20) -->
+        <div class="flex flex-col gap-gutter-sm">
+          <!-- COMPONENT: card-filled -->
+          <article data-component-id="card-filled" data-component-type="card" data-component-variant="filled" class="w-full rounded-md bg-surface-container-low text-on-surface p-gutter-md flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Previous</span>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant tabular-nums">11:26</span>
+            </div>
+            <p data-design-text-token="transcript-md" class="transcript-line font-transcript text-transcript-md text-on-surface-variant">
+              Good morning, welcome to the clinic.
+            </p>
+          </article>
+
+          <!-- COMPONENT: card-filled -->
+          <article data-component-id="card-filled" data-component-type="card" data-component-variant="filled" class="w-full rounded-md bg-surface-container-low text-on-surface p-gutter-md flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Previous</span>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant tabular-nums">11:26</span>
+            </div>
+            <p data-design-text-token="transcript-md" class="transcript-line font-transcript text-transcript-md text-on-surface-variant">
+              Do you have your appointment card ready?
+            </p>
+          </article>
+
+          <!-- Current / Newest Sentence (Highlighted at Bottom) -->
+          <article aria-live="polite" class="w-full rounded-md bg-surface-container-lowest text-on-surface border-2 border-primary shadow-sm p-gutter-lg flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-primary">Current Sentence</span>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant tabular-nums">Now</span>
+            </div>
+            <p id="current-sentence" data-design-text-token="transcript-lg" class="transcript-line font-transcript text-transcript-lg text-on-surface">
+              Hello, where can I help you check in?
+            </p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <!-- Bottom Anchored End Session Button -->
+    <footer class="pt-gutter-xs">
+      <!-- COMPONENT: button-destructive -->
+      <a id="end-session-btn" href="../home/Home.html" data-component-id="button-destructive" data-component-type="button" data-component-variant="destructive" class="w-full inline-flex items-center justify-center gap-gutter-sm min-h-[56px] px-gutter-xl py-gutter-md rounded-full bg-error text-on-error shadow-sm hover:opacity-90 active:scale-[0.98] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-error transition-[transform,opacity] duration-state-change ease-state-change cursor-pointer">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">stop_circle</span>
+        <span data-design-text-token="label-lg" class="font-label text-label-lg">End</span>
+      </a>
+    </footer>
+  </div>
+
+  <script data-stitch-original-script="9028db7d21ffec51===../../images/sign_hello.jpg|||94b5bf63924ee2f9===../../images/sign_where.jpg|||b484cd28ba214a41===../../images/sign_help.jpg">
+    (function () {
+      var signs = {
+        hello: {
+          img: 'https://lh3.googleusercontent.com/aida/ALJJyrDgqofIfFrFKAu6TPsiJb1nZ-6hQogMuZe7jFgaQpkIyHvDM1BrouUTEGo3_c6wbzAJx3x7LGd9SHJfkmuRSP2zUa8tT6lPOL8pMEZuCXJZOKeRZierXWLp_10fCQyPaEBytOOw_wspAtlWqI6EltEL3fXQQVtr8DtGXADW7AKCItFP_J4tgySdnFZOsBCvznlk7H6WZEwOqfFyJHnfxMeboXAYgskflv4jZubRNcr3ypqlyQ',
+          alt: 'ASL sign illustration for Hello',
+          badge: 'HELLO',
+          cue: 'Open hand at forehead, moving outward'
+        },
+        where: {
+          img: 'https://lh3.googleusercontent.com/aida/ALJJyrBh7jUhv8cH8E9my1cWQ_GdUsJCTb362L0zdwX2SWXp0H_kgvnEUrBfn16G-Le1zvuk5yniNt7tWJyMlHUCHkqDfJ9HKyMVhhPvIPVhnYxzg0HsTWm_z37uUcXpbOoIinbDhq2kZFiTM1MIb1g8BacME0qh42XhEOwy0uOSh8Hz641mjbvUkAIhPn1wUxoHnF8KXE5iAqGZWJg6N_2vdCsz441BUG99O44auZQKYGU3UCgalg',
+          alt: 'ASL sign illustration for Where',
+          badge: 'WHERE',
+          cue: 'Index finger raised, gentle side-to-side motion'
+        },
+        help: {
+          img: 'https://lh3.googleusercontent.com/aida/ALJJyrBNcJT4rzsFtYJQ69tfcxSj0F3AO3UjNr9b_kqCSgloZ7pHBTS7M9v3-lH_zRD5zqLpYeQaGHWe3TiVOrD3VEI3qrV9eUaBoVjmukwwugDR0QFJAclr8tOiHj0wjs60nKSrdfiT6TQdkzhyhtDYCTxv66YgsvdFUKSge1ApvUvh2qQKrZk6QgF-JWv7jaPL70x2URSPa9Pe61NExAC1XcYrgi-1j4C-c6jMM1ofiKRiHbj1',
+          alt: 'ASL sign illustration for Help',
+          badge: 'HELP',
+          cue: 'Closed fist resting on open palm, lifting upward'
+        }
+      };
+
+      var chips = document.querySelectorAll('.sign-chip');
+      var imgEl = document.getElementById('sign-visual-img');
+      var badgeEl = document.getElementById('sign-word-badge');
+      var cueEl = document.getElementById('sign-cue-text');
+
+      chips.forEach(function (chip) {
+        chip.addEventListener('click', function () {
+          var key = chip.getAttribute('data-sign');
+          var item = signs[key];
+          if (!item) return;
+
+          imgEl.src = item.img;
+          imgEl.alt = item.alt;
+          badgeEl.textContent = item.badge;
+          cueEl.textContent = item.cue;
+
+          chips.forEach(function (c) {
+            c.classList.remove('bg-primary', 'text-on-primary');
+            c.classList.add('bg-surface-container', 'text-on-surface');
+          });
+          chip.classList.remove('bg-surface-container', 'text-on-surface');
+          chip.classList.add('bg-primary', 'text-on-primary');
+        });
+      });
+
+      // Load user preferences from Home if set
+      var sizeLevel = 0; // 0 = standard, 1 = large, 2 = xl
+      try {
+        var saved = localStorage.getItem('signbridge_prefs');
+        if (saved) {
+          var parsed = JSON.parse(saved);
+          if (parsed.signIdx === 1) {
+            document.getElementById('sign-lang-label').textContent = 'Pakistani Sign Language (PSL)';
+          }
+          if (typeof parsed.sizeIdx === 'number') {
+            sizeLevel = parsed.sizeIdx;
+          }
+        }
+      } catch (e) {}
+
+      var currentSentence = document.getElementById('current-sentence');
+      function applyTextScale() {
+        var scales = ['text-transcript-lg', 'text-display-lg-mobile', 'text-display-lg'];
+        currentSentence.classList.remove('text-transcript-lg', 'text-display-lg-mobile', 'text-display-lg');
+        currentSentence.classList.add(scales[sizeLevel]);
+      }
+
+      document.getElementById('font-inc-btn').addEventListener('click', function () {
+        if (sizeLevel < 2) {
+          sizeLevel += 1;
+          applyTextScale();
+        }
+      });
+
+      document.getElementById('font-dec-btn').addEventListener('click', function () {
+        if (sizeLevel > 0) {
+          sizeLevel -= 1;
+          applyTextScale();
+        }
+      });
+
+      applyTextScale();
+    })();
+  </script>
+
+
+</body></html>

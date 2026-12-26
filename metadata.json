@@ -1,0 +1,6 @@
+{
+  "name": "SignBridge",
+  "description": "Real-time speech to sign language translator with on-device live captions and visual sign guidance for ASL and PSL.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

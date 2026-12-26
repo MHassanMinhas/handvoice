@@ -1,0 +1,294 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home — SignBridge</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="9e148950fb2cd167===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#005C55',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#0F766E',
+        'on-primary-container': '#A3FAEF',
+        'primary-tint': '#E8F3F0',
+        'on-primary-tint': '#00201D',
+        'secondary': '#904D00',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#FE932C',
+        'on-secondary-container': '#663500',
+        'secondary-tint': '#FFEDE3',
+        'on-secondary-tint': '#2F1500',
+        'tertiary': '#7F4025',
+        'on-tertiary': '#FFFFFF',
+        'tertiary-container': '#9C573A',
+        'on-tertiary-container': '#FFE5DB',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#93000A',
+        'background': '#F8F9FF',
+        'on-background': '#0B1C30',
+        'surface': '#F8F9FF',
+        'surface-dim': '#CBDBF5',
+        'surface-bright': '#F8F9FF',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#EFF4FF',
+        'surface-container': '#E5EEFF',
+        'surface-container-high': '#DCE9FF',
+        'surface-container-highest': '#D3E4FE',
+        'on-surface': '#0B1C30',
+        'surface-variant': '#D9E5E2',
+        'on-surface-variant': '#3E4947',
+        'outline': '#6E7977',
+        'outline-variant': '#BDC9C6',
+        'inverse-surface': '#213145',
+        'inverse-on-surface': '#EAF1FF',
+        'inverse-primary': '#80D5CB',
+        'shadow': '#000000',
+        'scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '20px',
+        'page-margin': '20px',
+        'section': '24px',
+      },
+      fontFamily: {
+        'display': ['"Lato"', 'sans-serif'],
+        'headline': ['"Lato"', 'sans-serif'],
+        'title': ['"Lato"', 'sans-serif'],
+        'body': ['"Lato"', 'sans-serif'],
+        'label': ['"Lato"', 'sans-serif'],
+        'transcript': ['"Tinos"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0.15px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0.15px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'transcript-lg': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '700' }],
+        'transcript-md': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Tinos:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-surface text-on-surface antialiased">
+  <div class="min-h-screen max-w-[390px] mx-auto bg-surface flex flex-col justify-between px-page-margin py-section gap-section">
+
+    <!-- Top Bar: App Identity & Settings Trigger -->
+    <header class="flex items-center justify-between gap-gutter-md">
+      <div class="flex items-center gap-gutter-sm">
+        <div class="w-10 h-10 rounded-md bg-primary text-on-primary flex items-center justify-center shadow-sm" aria-hidden="true">
+          <span class="material-symbols-outlined text-[22px]">sign_language</span>
+        </div>
+        <div class="flex flex-col">
+          <span data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">SignBridge</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Live Speech to Sign</span>
+        </div>
+      </div>
+
+      <!-- COMPONENT: button-icon -->
+      <button id="settings-toggle-btn" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Toggle translation settings" aria-expanded="false" class="inline-flex items-center justify-center w-12 h-12 rounded-full bg-surface-container-lowest text-on-surface border border-outline-variant hover:bg-surface-container-low focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary transition-colors duration-state-change ease-state-change cursor-pointer">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">tune</span>
+      </button>
+    </header>
+
+    <!-- Center Focal Point: Logo, Purpose, and Large Start Button -->
+    <main class="flex-1 flex flex-col items-center justify-center text-center gap-section py-gutter-lg">
+      <div class="w-24 h-24 rounded-xl bg-primary-tint text-primary flex items-center justify-center border border-outline-variant shadow-sm" aria-hidden="true">
+        <span class="material-symbols-outlined text-[48px]">hearing</span>
+      </div>
+
+      <div class="flex flex-col items-center gap-gutter-sm max-w-[300px]">
+        <!-- COMPONENT: typography-display -->
+        <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg-mobile" class="font-display text-display-lg-mobile text-on-surface text-balance">Real-Time Sign Translator</h1>
+
+        <!-- COMPONENT: typography-body -->
+        <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface-variant text-pretty">Tap Start to translate live speech.</p>
+      </div>
+
+      <!-- Large Accessible Start Action -->
+      <div class="w-full flex flex-col items-center gap-gutter-md pt-gutter-sm">
+        <!-- COMPONENT: button-primary -->
+        <a id="start-translation-btn" href="../live-translation/LiveTranslation.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center gap-gutter-md min-h-[64px] px-gutter-xl py-gutter-lg rounded-full bg-primary text-on-primary shadow-md hover:bg-primary-container active:scale-[0.98] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary transition-[transform,background-color] duration-state-change ease-state-change cursor-pointer">
+          <span class="material-symbols-outlined text-[26px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">mic</span>
+          <span data-design-text-token="headline-md" class="font-headline text-headline-md">Start</span>
+        </a>
+
+        <p data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant">
+          Audio stays on-device and clears when you end.
+        </p>
+      </div>
+    </main>
+
+    <!-- Bottom Quick Preferences Summary & Expandable Settings -->
+    <footer class="flex flex-col gap-gutter-md">
+      <div id="settings-panel" hidden class="flex flex-col gap-gutter-sm">
+        <div class="flex items-center justify-between px-gutter-xs">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant">Preferences</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-primary">Tap to cycle</span>
+        </div>
+
+        <!-- Sign Language Preference -->
+        <!-- COMPONENT: card-interactive-2 -->
+        <button id="pref-sign-lang" type="button" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="w-full text-left rounded-md bg-surface-container-lowest text-on-surface border border-outline-variant p-gutter-lg flex items-center justify-between gap-gutter-md hover:bg-surface-container-low focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary transition-colors duration-state-change ease-state-change cursor-pointer">
+          <div class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant">Sign Language</span>
+            <span id="val-sign-lang" data-design-text-token="title-md" class="font-title text-title-md text-on-surface">American Sign Language (ASL)</span>
+          </div>
+          <span class="material-symbols-outlined text-on-surface-variant text-[20px]" aria-hidden="true">swap_horiz</span>
+        </button>
+
+        <!-- Spoken Language Preference -->
+        <!-- COMPONENT: card-interactive-2 -->
+        <button id="pref-spoken-lang" type="button" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="w-full text-left rounded-md bg-surface-container-lowest text-on-surface border border-outline-variant p-gutter-lg flex items-center justify-between gap-gutter-md hover:bg-surface-container-low focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary transition-colors duration-state-change ease-state-change cursor-pointer">
+          <div class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant">Spoken Language</span>
+            <span id="val-spoken-lang" data-design-text-token="title-md" class="font-title text-title-md text-on-surface">English</span>
+          </div>
+          <span class="material-symbols-outlined text-on-surface-variant text-[20px]" aria-hidden="true">swap_horiz</span>
+        </button>
+
+        <!-- Text Size Preference -->
+        <!-- COMPONENT: card-interactive-2 -->
+        <button id="pref-text-size" type="button" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="w-full text-left rounded-md bg-surface-container-lowest text-on-surface border border-outline-variant p-gutter-lg flex items-center justify-between gap-gutter-md hover:bg-surface-container-low focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary transition-colors duration-state-change ease-state-change cursor-pointer">
+          <div class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant">Caption Text Size</span>
+            <span id="val-text-size" data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Standard (Times Serif)</span>
+          </div>
+          <span class="material-symbols-outlined text-on-surface-variant text-[20px]" aria-hidden="true">format_size</span>
+        </button>
+      </div>
+
+      <!-- Compact Active Settings Pill Bar (Always Visible) -->
+      <button id="quick-summary-btn" type="button" class="w-full rounded-md bg-surface-container-low text-on-surface px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-sm hover:bg-surface-container transition-colors duration-state-change ease-state-change cursor-pointer">
+        <div class="flex items-center gap-gutter-sm">
+          <span class="material-symbols-outlined text-primary text-[18px]" aria-hidden="true">translate</span>
+          <span id="summary-text" data-design-text-token="label-md" class="font-label text-label-md text-on-surface">ASL • English • Standard Text</span>
+        </div>
+        <span id="summary-chevron" class="material-symbols-outlined text-on-surface-variant text-[18px]" aria-hidden="true">expand_less</span>
+      </button>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      var settingsPanel = document.getElementById('settings-panel');
+      var toggleBtn = document.getElementById('settings-toggle-btn');
+      var quickBtn = document.getElementById('quick-summary-btn');
+      var chevron = document.getElementById('summary-chevron');
+
+      var signLangs = ['American Sign Language (ASL)', 'Pakistani Sign Language (PSL)'];
+      var spokenLangs = ['English', 'Urdu', 'English + Urdu'];
+      var textSizes = ['Standard (Times Serif)', 'Large (Times Serif)', 'Extra Large (Times Serif)'];
+
+      var state = { signIdx: 0, spokenIdx: 0, sizeIdx: 0 };
+
+      try {
+        var saved = localStorage.getItem('signbridge_prefs');
+        if (saved) {
+          var parsed = JSON.parse(saved);
+          if (typeof parsed.signIdx === 'number') state.signIdx = parsed.signIdx % signLangs.length;
+          if (typeof parsed.spokenIdx === 'number') state.spokenIdx = parsed.spokenIdx % spokenLangs.length;
+          if (typeof parsed.sizeIdx === 'number') state.sizeIdx = parsed.sizeIdx % textSizes.length;
+        }
+      } catch (e) {}
+
+      function renderPrefs() {
+        document.getElementById('val-sign-lang').textContent = signLangs[state.signIdx];
+        document.getElementById('val-spoken-lang').textContent = spokenLangs[state.spokenIdx];
+        document.getElementById('val-text-size').textContent = textSizes[state.sizeIdx];
+
+        var shortSign = state.signIdx === 0 ? 'ASL' : 'PSL';
+        var shortSize = ['Standard', 'Large', 'Extra Large'][state.sizeIdx];
+        document.getElementById('summary-text').textContent = shortSign + ' • ' + spokenLangs[state.spokenIdx] + ' • ' + shortSize + ' Text';
+
+        try {
+          localStorage.setItem('signbridge_prefs', JSON.stringify(state));
+        } catch (e) {}
+      }
+
+      function toggleSettings() {
+        var isHidden = settingsPanel.hasAttribute('hidden');
+        if (isHidden) {
+          settingsPanel.removeAttribute('hidden');
+          toggleBtn.setAttribute('aria-expanded', 'true');
+          chevron.textContent = 'expand_more';
+        } else {
+          settingsPanel.setAttribute('hidden', '');
+          toggleBtn.setAttribute('aria-expanded', 'false');
+          chevron.textContent = 'expand_less';
+        }
+      }
+
+      toggleBtn.addEventListener('click', toggleSettings);
+      quickBtn.addEventListener('click', toggleSettings);
+
+      document.getElementById('pref-sign-lang').addEventListener('click', function () {
+        state.signIdx = (state.signIdx + 1) % signLangs.length;
+        renderPrefs();
+      });
+
+      document.getElementById('pref-spoken-lang').addEventListener('click', function () {
+        state.spokenIdx = (state.spokenIdx + 1) % spokenLangs.length;
+        renderPrefs();
+      });
+
+      document.getElementById('pref-text-size').addEventListener('click', function () {
+        state.sizeIdx = (state.sizeIdx + 1) % textSizes.length;
+        renderPrefs();
+      });
+
+      renderPrefs();
+    })();
+  </script>
+
+
+</body></html>
